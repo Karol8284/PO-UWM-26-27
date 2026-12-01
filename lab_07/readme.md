@@ -2083,3 +2083,7 @@ pl.edu.uwm.wmii.programowanie.obiektowe.s123456.z4
 Każda publiczna klasa oraz każdy publiczny interfejs powinny znajdować się w osobnym pliku.
 
 ### Powodzenia! :)
+
+# Kolokwium nr 1:
+- [grupa A](https://u2l.ai/PO-kolokwium-nr-1-A)
+- [grupa B](https://u2l.ai/PO-kolokwium-nr-1-all)
